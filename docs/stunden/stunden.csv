@@ -4,10 +4,13 @@ datum,person,issue,phase,disziplin,stunden,beschreibung
 2026-10-11,TiRe0110,,Konzeption,Projektmanagement,2,Blog 1 verfasst / Kanban-Board um Story-Points erweitert
 2026-10-11,Hannes,,Konzeption,Projektmanagement,1, Unterstüzung für Blog 1 verfasst
 2026-10-13,Hannes,,Entwurf,Analyse & Entwurf,2, Aktivitätsdiagramm erstellung
+2026-10-14,maxiii1232,,Konzeption,Anforderungen,1.5,Use-Case-Diagramm erstellt
+2026-10-14,maxiii1232,,Konzeption,Anforderungen,1.5,UI-Entwurf Werkstatt und Arena erstellt
 2026-10-18,prkeMeiko,,Konzeption,Anforderungen,3,UI-Mockup erstellt
 2026-10-18,js1js1js1,,Konzeption,Anforderungen,2.5,SRS erstellt + Blog 2 geupdated
 2026-10-20,prkeMeiko,,Konzeption,Architektur,0.5,Sequenzdiagramm für die Auswahl der Kreiselkomponenten ertsellt
 2026-10-20,TiRe0110,,Konzeption,Architektur,2,Sequenzdiagramm: 'Lobby suchen und erstellen' und Aktivitätsdiagramm 'Registrierung'
+2026-10-20,maxiii1232,,Konzeption,Architektur,1.5,Aktivitätsdiagramme 'Anmelden' und 'Rangliste ansehen' erstellt
 2026-10-25,Hannes,,Konzeption,Projektmanagement,2, Blog 3 verfasst
 2026-10-25,TiRe0110,,Konzeption,Projektmanagement,1,Unterstüzung für Blog 3 verfasst
 2026-10-28,Knick1301,,Konzeption,Projektmanagement,1,Blog 3
@@ -15,9 +18,14 @@ datum,person,issue,phase,disziplin,stunden,beschreibung
 2026-10-28,TiRe0110,,Implementierung,Implementierung,4,Prototyp Backend & Frontend
 2026-10-28,Knick1301,,Konzeption,Projektmanagement,0.5,Klassendiagramm
 2026-11-01,js1js1js1,,Konzeption,Projektmanagement,1.5,Blog 4
+2026-11-01,maxiii1232,,Konzeption,Architektur,3,Sequenzdiagramme Lobby + Kreiselkomponente an Klassen angepasst / Sequenzdiagramm Rangliste erstellt / Anforderungsspezifikation aktualisiert
 2026-10-13,TiRe0110,,Implementierung,Implementierung,3.5,Freunde-System
+2026-11-05,maxiii1232,,Implementierung,Implementierung,1.5,Prototyp lokal aufgesetzt + Layout-Bug im Baukasten behoben
+2026-11-06,maxiii1232,,Konzeption,Anforderungen,1.5,Anforderungen für Kampfsystem ausgearbeitet
 2026-11-08,prkeMeiko,,Konzeption,Projektmanagement,0.5,Blog 5
+2026-11-08,maxiii1232,,Implementierung,Implementierung,1,Screenshots aller Seiten erstellt + Einarbeitung Kampfsystem
 2026-11-10, Knick1301,#10 + #2 + #3 + #9 + #13 + #8 + #14 , Implementierung, Implementierung, 7, Backendlogik + 3D-Modelle + Frontend
 2026-11-15,TiRe0110,,Konzeption,Projektmanagement,1.5,Blog 6 verfasst
+2026-11-22,maxiii1232,,Konzeption,Projektmanagement,2,Blog 7 verfasst
 2026-11-25,Knick1301,,Konstruktion,Infrastruktur,5.5,Docker-Testumgebung + CI/CD-Pipeline
-2026-11-28,Hannes,,Konstruktion,Infrastruktur,2,Blog 8 Einarbeitung in CI/CD-Pipelines für Blockeintrag 
+2026-11-28,Hannes,,Konstruktion,Infrastruktur,2,Blog 8 Einarbeitung in CI/CD-Pipelines für Blockeintrag
